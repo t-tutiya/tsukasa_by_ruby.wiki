@@ -1,7 +1,7 @@
 # リファレンスマニュアル
 
 * コントロール
- * [Tsukasa](https://github.com/t-tutiya/tsukasa/wiki/Control)
+ * [Tsukasa](https://github.com/t-tutiya/tsukasa/wiki/Tsukasa)
  * [Control](https://github.com/t-tutiya/tsukasa/wiki/Control)
  * [ImageControl](https://github.com/t-tutiya/tsukasa/wiki/ImageControl)
  * [LayoutControl](https://github.com/t-tutiya/tsukasa/wiki/LayoutControl)
