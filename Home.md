@@ -3,3 +3,4 @@
 * コントロール
  * [Controlクラス](https://github.com/t-tutiya/tsukasa/wiki/Controlクラス)
  * [ImageControlクラス](https://github.com/t-tutiya/tsukasa/wiki/ImageControl%E3%82%AF%E3%83%A9%E3%82%B9)
+ * [TextPageControlクラス](https://github.com/t-tutiya/tsukasa/wiki/TextPageControl%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%AB)
