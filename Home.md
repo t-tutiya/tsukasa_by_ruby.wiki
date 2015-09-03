@@ -9,4 +9,5 @@
  * [SoundControl](https://github.com/t-tutiya/tsukasa/wiki/SoundControl)
  * [TileImageControl](https://github.com/t-tutiya/tsukasa/wiki/TileImageControl)
 * モジュール
+ * [Drawable](https://github.com/t-tutiya/tsukasa/wiki/Drawable)
  * [Clickable](https://github.com/t-tutiya/tsukasa/wiki/Clickable)
