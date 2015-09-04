@@ -95,7 +95,7 @@ draw_opsionハッシュの中身は以下になります。DXRubyに直接渡し
  * :in_back  / :out_back  / :inout_back 
  * :in_bounce  / :out_bounce / :inout_bounce
  * :in_elastic / :out_elastic  / :inout_elastic 
-  * 参考： http://easings.net/ja
+    * 参考： http://easings.net/ja
 
 ##````move_path````
 
