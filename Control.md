@@ -102,6 +102,7 @@ _SET_ :draw_option, alpha: 128
  * 条件判定については````_CHECK_````コマンドを参照してください。
  * ````easing````を指定した場合、値に応じて加速度を踏まえた移動が行えます。指定できるオプションは以下の３２種類です。
    * :liner （初期値。線形移動）
+   * :liner （初期値。線形移動）
    * :swing 
    * :in_quad / :out_quad  / :inout_quad 
    * :in_cubic / :out_cubic / :inout_cubic
