@@ -101,19 +101,19 @@ _SET_ :draw_option, alpha: 128
  * ````check````を設定した場合、毎フレームの````_MOVE_````コマンドの開始前に条件判定を行い、条件が成立している場合はブロックを処理した後````_MOVE_````コマンドを終了します。
  * 条件判定については````_CHECK_````コマンドを参照してください。
  * ````easing````を指定した場合、値に応じて加速度を踏まえた移動が行えます。指定できるオプションは以下の３２種類です。
-  * :liner （初期値。線形移動）
-  * :swing 
-  * :in_quad / :out_quad  / :inout_quad 
-  * :in_cubic / :out_cubic / :inout_cubic
-  * :in_quart / :out_quart / :inout_quart
-  * :in_quint / :out_quint / :inout_quint
-  * :in_expo  / :out_expo  / :inout_expo 
-  * :in_sine  / :out_sine  / :inout_sine 
-  * :in_circ  / :out_circ  / :inout_circ 
-  * :in_back  / :out_back  / :inout_back 
-  * :in_bounce  / :out_bounce / :inout_bounce
-  * :in_elastic / :out_elastic  / :inout_elastic 
-    * 参考： http://easings.net/ja
+   * :liner （初期値。線形移動）
+   * :swing 
+   * :in_quad / :out_quad  / :inout_quad 
+   * :in_cubic / :out_cubic / :inout_cubic
+   * :in_quart / :out_quart / :inout_quart
+   * :in_quint / :out_quint / :inout_quint
+   * :in_expo  / :out_expo  / :inout_expo 
+   * :in_sine  / :out_sine  / :inout_sine 
+   * :in_circ  / :out_circ  / :inout_circ 
+   * :in_back  / :out_back  / :inout_back 
+   * :in_bounce  / :out_bounce / :inout_bounce
+   * :in_elastic / :out_elastic  / :inout_elastic 
+      * 参考： http://easings.net/ja
 
 ##````_WAIT_````
 
