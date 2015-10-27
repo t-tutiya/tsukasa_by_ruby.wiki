@@ -97,22 +97,22 @@ _SET_ :draw_option, alpha: 128
 * プロパティに設定する値は、配列だけでなく、単一の数字も設定できます。その場合、その数字は終了時の値とみなし、コントロールの現在の値が開始時の値として初期化されます。
 * 複数のコマンドを並列動作させる為、````_MOVE_````コマンドはスクリプトの処理を停止しません。````_MOVE_````が終わるまで処理を停止したい時は、````"_WAIT_ [:command], command: :_MOVE_"````として、待機させる必要があります。
 * ````option````ハッシュで、コマンドにオプションを付与できます。
-* * ````count````を指定した場合、そのフレーム数からスタートします。
-* * ````check````を設定した場合、毎フレームの````_MOVE_````コマンドの開始前に条件判定を行い、条件が成立している場合はブロックを処理した後````_MOVE_````コマンドを終了します。
-* * 条件判定については````_CHECK_````コマンドを参照してください。
-* * ````easing````を指定した場合、値に応じて加速度を踏まえた移動が行えます。指定できるオプションは以下の３２種類です。
- * :liner （初期値。線形移動）
- * :swing 
- * :in_quad / :out_quad  / :inout_quad 
- * :in_cubic / :out_cubic / :inout_cubic
- * :in_quart / :out_quart / :inout_quart
- * :in_quint / :out_quint / :inout_quint
- * :in_expo  / :out_expo  / :inout_expo 
- * :in_sine  / :out_sine  / :inout_sine 
- * :in_circ  / :out_circ  / :inout_circ 
- * :in_back  / :out_back  / :inout_back 
- * :in_bounce  / :out_bounce / :inout_bounce
- * :in_elastic / :out_elastic  / :inout_elastic 
+ * ````count````を指定した場合、そのフレーム数からスタートします。
+ * ````check````を設定した場合、毎フレームの````_MOVE_````コマンドの開始前に条件判定を行い、条件が成立している場合はブロックを処理した後````_MOVE_````コマンドを終了します。
+ * 条件判定については````_CHECK_````コマンドを参照してください。
+ * ````easing````を指定した場合、値に応じて加速度を踏まえた移動が行えます。指定できるオプションは以下の３２種類です。
+  * :liner （初期値。線形移動）
+  * :swing 
+  * :in_quad / :out_quad  / :inout_quad 
+  * :in_cubic / :out_cubic / :inout_cubic
+  * :in_quart / :out_quart / :inout_quart
+  * :in_quint / :out_quint / :inout_quint
+  * :in_expo  / :out_expo  / :inout_expo 
+  * :in_sine  / :out_sine  / :inout_sine 
+  * :in_circ  / :out_circ  / :inout_circ 
+  * :in_back  / :out_back  / :inout_back 
+  * :in_bounce  / :out_bounce / :inout_bounce
+  * :in_elastic / :out_elastic  / :inout_elastic 
     * 参考： http://easings.net/ja
 
 ##````_WAIT_````
