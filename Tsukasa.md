@@ -20,8 +20,8 @@
 
 * 現状では_MODE_STATUS_で管理しているのは````wake````モードのみです。廃止できないか検討中です。
 * cursor_typeで指定できるのは以下になります。
-* * IDC_APPSTARTING 標準の矢印カーソルと小さい砂時計カーソル
-* * IDC_ARROW 標準の矢印カーソル
+ * IDC_APPSTARTING 標準の矢印カーソルと小さい砂時計カーソル
+ * IDC_ARROW 標準の矢印カーソル
 * * IDC_CROSS 十字カーソル
 * * IDC_HAND ハンドカーソル
 * * IDC_HELP 矢印と疑問符
