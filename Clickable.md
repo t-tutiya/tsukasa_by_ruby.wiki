@@ -31,8 +31,18 @@
 | ブロック | 	実行するコマンド |
 
 * 現在のフレームと１フレーム前のマウス座標を比較し、移動している場合ブロックが実行されます。
-* ブロックに渡されるハッシュでマウスの座標が格納された````x```` ````y````パラメータが渡されます。
-
+* ブロックに渡されるハッシュでマウスの座標が格納された````_X_```` ````_Y_````パラメータが渡されます。
+````
+//サンプル：マウスカーソルに連動して動く画像
+	_CREATE_ :LayoutControl do
+		_CREATE_ :ImageControl do
+			_SET_ file_path: "./normal.png"
+		end
+		on_mouse_move do |options|
+			_SET_ x: options[:_X_], y: options[:_Y_]
+		end
+	end
+````
 ##````on_mouse_over````
 
 | オプション | 説明          |
