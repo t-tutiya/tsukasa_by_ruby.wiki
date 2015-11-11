@@ -35,12 +35,6 @@
  * IDC_UPARROW 上を指す垂直の矢印カーソル
  * IDC_WAIT 砂時計カーソル
 
-sample
-````
-//カーソルの形状を変える
-@	_SET_ cursor_type: IDC_SIZEALL
-````
-
 下記はシステムで使用しています。
 
 | オプション | 説明          |
