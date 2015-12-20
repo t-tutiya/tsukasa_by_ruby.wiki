@@ -198,23 +198,6 @@ _SET_ :draw_option, alpha: 128
 
 * データストアに対し、キーで指定したデータが````nil````でなければ成立。
 
-####キー：requested_close　値：true（固定）
-
-* ウィンドウの閉じるボタンが押されていれば成立。
-* 初期状態ではdefault_script.rbで以下のように宣言され、閉じるボタンが押されたらアプリが終了するようになっています。
-
-default_script.rb
-````
-_CREATE_ :LayoutControl do
-  _LOOP_ do
-    #ウィンドウの閉じるボタンが押された場合に呼びだされる。
-    _CHECK_ requested_close: true do
-      _EXIT_ #アプリを終了する
-    end
-  end
-end
-````
-
 ##````_WAIT_````
 
 | オプション | 説明          |
