@@ -68,6 +68,19 @@
 ####````:requested_close````
 
 * ウィンドウの閉じるボタンが押下された場合
+* 初期状態ではdefault_script.rbで以下のように宣言され、閉じるボタンが押されたらアプリが終了するようになっています。
+
+default_script.rb
+````
+_CREATE_ :LayoutControl do
+  _LOOP_ do
+    #ウィンドウの閉じるボタンが押された場合に呼びだされる。
+    _CHECK_ mouse: [:requested_close] do
+      _EXIT_ #アプリを終了する
+    end
+  end
+end
+````
 
 #コマンド
 
