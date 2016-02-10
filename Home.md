@@ -13,8 +13,8 @@
  * [RenderTargetControl](https://github.com/t-tutiya/tsukasa/wiki/RenderTargetControl)
  * [SoundControl](https://github.com/t-tutiya/tsukasa/wiki/SoundControl)
  * [TileMapControl](https://github.com/t-tutiya/tsukasa/wiki/TileMapControl)
-* サポートコントロール
  * [TextPageControl](https://github.com/t-tutiya/tsukasa/wiki/TextPageControl)
+* サポートコントロール
  * [ColorkeyControl](https://github.com/t-tutiya/tsukasa/wiki/ColorkeyControl)
  * [RuleShaderControl](https://github.com/t-tutiya/tsukasa/wiki/RuleShaderControl)
 * モジュール
