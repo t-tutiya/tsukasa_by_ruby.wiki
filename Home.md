@@ -1,5 +1,7 @@
 # リファレンスマニュアル
-
+* 記法
+ * [司スクリプト記法](https://github.com/t-tutiya/tsukasa/wiki/Tsukasa)
+ * [tksスクリプト記法](https://github.com/t-tutiya/tsukasa/wiki/Tsukasa)
 * コントロール
  * [Tsukasa](https://github.com/t-tutiya/tsukasa/wiki/Tsukasa)
  * [Control](https://github.com/t-tutiya/tsukasa/wiki/Control)
