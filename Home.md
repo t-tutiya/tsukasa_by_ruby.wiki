@@ -4,6 +4,7 @@
  * [司スクリプト記法](https://github.com/t-tutiya/tsukasa/wiki/%E5%8F%B8%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E8%A8%98%E6%B3%95)
  * [tksスクリプト記法](https://github.com/t-tutiya/tsukasa/wiki/tks%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E8%A8%98%E6%B3%95)
  * [標準ユーザー定義コマンド](https://github.com/t-tutiya/tsukasa/wiki/%E6%A8%99%E6%BA%96%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E5%AE%9A%E7%BE%A9%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
+ * [キーコード定数（外部サイト）](http://mirichi.github.io/dxruby-doc/api/constant_keycode.html)
 * コントロール
  * [Tsukasa](https://github.com/t-tutiya/tsukasa/wiki/Tsukasa)
  * [Control](https://github.com/t-tutiya/tsukasa/wiki/Control)
