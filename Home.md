@@ -15,5 +15,6 @@
  * [ColorkeyControl](https://github.com/t-tutiya/tsukasa/wiki/ColorkeyControl)
  * [RuleShaderControl](https://github.com/t-tutiya/tsukasa/wiki/RuleShaderControl)
 * モジュール
+ * [Layoutable](https://github.com/t-tutiya/tsukasa/wiki/Layoutable)
  * [Drawable](https://github.com/t-tutiya/tsukasa/wiki/Drawable)
  * [Clickable](https://github.com/t-tutiya/tsukasa/wiki/Clickable)
