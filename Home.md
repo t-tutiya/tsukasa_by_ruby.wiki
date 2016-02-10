@@ -13,7 +13,7 @@
 * サポートコントロール
  * [TextPageControl](https://github.com/t-tutiya/tsukasa/wiki/TextPageControl)
  * [ColorkeyControl](https://github.com/t-tutiya/tsukasa/wiki/ColorkeyControl)
- * [ShaderControl](https://github.com/t-tutiya/tsukasa/wiki/ShaderControl)
+ * [RuleShaderControl](https://github.com/t-tutiya/tsukasa/wiki/RuleShaderControl)
 * モジュール
  * [Drawable](https://github.com/t-tutiya/tsukasa/wiki/Drawable)
  * [Clickable](https://github.com/t-tutiya/tsukasa/wiki/Clickable)
