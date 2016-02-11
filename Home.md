@@ -1,5 +1,5 @@
 # リファレンスマニュアル
-* [概要とフォルダ構成](https://github.com/t-tutiya/tsukasa/wiki/%E6%A6%82%E8%A6%81%E3%81%A8%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E6%A7%8B%E6%88%90)
+* [概要／特徴／フォルダ構成](https://github.com/t-tutiya/tsukasa/wiki/%E5%8F%B8%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%81%AE%E6%A6%82%E8%A6%81%EF%BC%8F%E7%89%B9%E5%BE%B4%EF%BC%8F%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E6%A7%8B%E6%88%90)
 * 各種解説
  * 導入手順（作成中）
  * [司スクリプト記法](https://github.com/t-tutiya/tsukasa/wiki/%E5%8F%B8%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E8%A8%98%E6%B3%95)
