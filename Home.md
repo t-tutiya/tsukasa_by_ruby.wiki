@@ -11,14 +11,13 @@
  * [Control](https://github.com/t-tutiya/tsukasa/wiki/Control)
  * [ImageControl](https://github.com/t-tutiya/tsukasa/wiki/ImageControl)
  * [LayoutControl](https://github.com/t-tutiya/tsukasa/wiki/LayoutControl)
+ * [ClickableLayoutControl](https://github.com/t-tutiya/tsukasa/wiki/ClickableLayoutControl)
  * [RenderTargetControl](https://github.com/t-tutiya/tsukasa/wiki/RenderTargetControl)
  * [SoundControl](https://github.com/t-tutiya/tsukasa/wiki/SoundControl)
  * [TileMapControl](https://github.com/t-tutiya/tsukasa/wiki/TileMapControl)
  * [TextPageControl](https://github.com/t-tutiya/tsukasa/wiki/TextPageControl)
 * サポートコントロール
+ * [LayoutableControl](https://github.com/t-tutiya/tsukasa/wiki/LayoutableControl)
+ * [DrawableControl](https://github.com/t-tutiya/tsukasa/wiki/DrawableControl)
  * [ColorkeyControl](https://github.com/t-tutiya/tsukasa/wiki/ColorkeyControl)
  * [RuleShaderControl](https://github.com/t-tutiya/tsukasa/wiki/RuleShaderControl)
-* モジュール
- * [Layoutable](https://github.com/t-tutiya/tsukasa/wiki/Layoutable)
- * [Drawable](https://github.com/t-tutiya/tsukasa/wiki/Drawable)
- * [Clickable](https://github.com/t-tutiya/tsukasa/wiki/Clickable)
