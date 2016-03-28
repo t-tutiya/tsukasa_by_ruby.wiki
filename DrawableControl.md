@@ -1,7 +1,10 @@
 #解説
 
 * 描画機能を持つLayoutableControlです。
-* LayoutableControlクラスを継承しており、LayoutableControlの全てのコマンドを使用できます。
+
+#ベースコントロール
+
+````LayoutableControl````
 
 #プロパティ
 

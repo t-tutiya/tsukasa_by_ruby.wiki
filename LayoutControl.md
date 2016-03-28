@@ -1,11 +1,13 @@
-.LayoutControlコントロール
+.LayoutControl
 #解説
 
 * 描画コントロールをグループ化するためのコントロールです。
 * LayoutControlにＸＹ座標を更新すると、子コントロールがその座標を原点として移動します。
 * width,heightを設定すると、回り込みや下揃え時に反映されます。
-* Layoutモジュールを継承しており、Layoutモジュールの全てのコマンドを使用できます。
-* Clikableモジュールをインクルードしており、Clikableの全てのコマンドを使用できます。
+
+#ベースコントロール
+
+````LayoutableControl````
 
 #プロパティ
 
