@@ -43,9 +43,13 @@
 
 * カーソルが指定範囲の外に移動した場合成立
 
-####````:key_down/:right_key_down````
+####````:key_push/:right_key_push````
 
 * マウスボタンが押下された場合成立
+
+####````:key_down/:right_key_down````
+
+* マウスボタンが継続押下されている場合成立
 
 ####````:key_down_out/:right_key_down_out````
 
