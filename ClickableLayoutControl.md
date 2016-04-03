@@ -6,7 +6,7 @@
 
 #ベースコントロール
 
- ````LayoutControl````
+* ````LayoutControl````
 
 #プロパティ
 
