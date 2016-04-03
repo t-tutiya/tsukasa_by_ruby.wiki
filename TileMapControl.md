@@ -6,7 +6,7 @@ TileMapControl
 
 #ベースコントロール
 
-````RenderTargetControl````
+* ````RenderTargetControl````
 
 #オプション
 

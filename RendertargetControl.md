@@ -6,7 +6,7 @@
 
 #ベースコントロール
 
-````DrawableControl````
+* ````DrawableControl````
 
 #プロパティ
 

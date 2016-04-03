@@ -4,7 +4,7 @@
 
 #ベースコントロール
 
-````LayoutableControl````
+* ````LayoutableControl````
 
 #プロパティ
 
