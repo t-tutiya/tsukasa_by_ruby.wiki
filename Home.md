@@ -18,7 +18,6 @@
 * サポートコントロール
  * [LayoutableControl](https://github.com/t-tutiya/tsukasa/wiki/LayoutableControl)
  * [DrawableControl](https://github.com/t-tutiya/tsukasa/wiki/DrawableControl)
- * [ColorkeyControl](https://github.com/t-tutiya/tsukasa/wiki/ColorkeyControl)
  * [RuleShaderControl](https://github.com/t-tutiya/tsukasa/wiki/RuleShaderControl)
 * リソース
  * [標準ユーザー定義コマンド](https://github.com/t-tutiya/tsukasa/wiki/%E6%A8%99%E6%BA%96%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E5%AE%9A%E7%BE%A9%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
